@@ -77,7 +77,9 @@ for a general Orbit note. Mark future content `draft: true` until its announceme
 is ready to accompany a verified deployment, and preserve note IDs across edits.
 The website groups new notes by audience into separate update pages and RSS items
 and links each title to the full note at the deployed SHA. A first deployment
-without a predecessor establishes the universe baseline.
+without a predecessor establishes the universe baseline. To withdraw a published deployment
+note, set `withdrawn: true` in its www publication record. The next website build
+removes the generated post from the site and feeds.
 
 Main and historical deployment summaries select player-facing feat/fix/perf Conventional Commits since
 the previous recorded deployment. Routine tooling/dependency commits are omitted.

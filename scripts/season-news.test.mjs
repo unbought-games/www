@@ -53,6 +53,7 @@ test('publishing a mixed seasonal release includes main merge notes and newly en
   });
   const source = {repository:game.repository,releases:[],deployments:[
     makeRecord('first',deployed,before),
+    {...makeRecord('withdrawn',deployed,before), withdrawn:true},
     makeRecord('rollback',before,deployed),
     {...makeRecord('new',shared), universe:next, universe_name:'New universe', source_branch:'main'},
   ]};

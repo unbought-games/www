@@ -50,6 +50,7 @@ export async function importNews(root, games) {
     const releasedCommits = new Set(source.releases.map(record => record.commit));
     for (const record of source.deployments) {
       validateRecord(record,'deployment');
+      if (record.withdrawn === true) continue;
       const seasonal = record.source_branch?.startsWith('prod/');
       if (!seasonal && releasedCommits.has(record.commit)) continue;
       if (!record.previous) continue; // Establishing a baseline must not announce the entire repository history.

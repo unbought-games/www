@@ -6,5 +6,6 @@
   "universe": "d0cc4915-5e59-4b1b-a223-df1e2048ef18",
   "universe_name": "Andromeda",
   "source_branch": "prod/S001",
-  "previous": "b871564b8afeb878fbd3c7e62345bb28ef062461"
+  "previous": "b871564b8afeb878fbd3c7e62345bb28ef062461",
+  "withdrawn": true
 }

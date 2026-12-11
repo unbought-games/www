@@ -1,0 +1,10 @@
+{
+  "kind": "deployment",
+  "commit": "6566661fe0d1b3ebcb3c87f71bd698bc07282433",
+  "published": "2026-12-11T12:46:17.572972+00:00",
+  "id": "d0cc4915-5e59-4b1b-a223-df1e2048ef18-s001-6566661fe0d1",
+  "universe": "d0cc4915-5e59-4b1b-a223-df1e2048ef18",
+  "universe_name": "Andromeda",
+  "source_branch": "prod/S001",
+  "previous": "b871564b8afeb878fbd3c7e62345bb28ef062461"
+}
